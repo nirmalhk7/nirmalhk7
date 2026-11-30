@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
@@ -28,11 +29,8 @@ jobs:
       - name: Test README updater
         run: node --test scripts/generate-readme.test.mjs
 
-      - name: Refresh generated project radar
+      - name: Refresh public work ledger
         run: node scripts/update-readme.mjs
-        env:
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and push changes
         run: |
@@ -44,5 +42,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md
-          git commit -m 'chore: refresh profile project radar'
-          git push
+          git commit -m 'chore: refresh profile work ledger'
+          git push origin HEAD:refs/heads/main
