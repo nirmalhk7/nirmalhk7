@@ -15,6 +15,8 @@ MSCS, CU Boulder · Previously at Visa
 | [Basera](https://github.com/nirmalhk7/basera) | Next.js map explorer with source-attributed layers that distinguish partial coverage from an empty result or failed request. | [Merged geocoding, caching, and layer refactor](https://github.com/nirmalhk7/basera/pull/9) |
 | [ATSKit](https://github.com/nirmalhk7/atskit) | Python toolkit that streams job listings as each applicant tracking system responds, with per-host rate limits and retries. | [CLI docs and examples](https://github.com/nirmalhk7/atskit/blob/main/docs/cli.md) |
 
+**Upstream contribution:** [Cloudy #39](https://github.com/NTARI-RAND/Cloudy/pull/39) replaced repeated Go log scans with a dependency index. Median cycle-check time fell from 694 to 63 µs on a chain and 651 to 63 µs on a branching graph in local synthetic benchmarks. Tests checked that decisions stayed the same before and after replay; the maintainer approved the change and CI passed.
+
 <!-- START_AUTOMATED_PROJECTS -->
 
 ## Public work ledger
